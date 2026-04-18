@@ -1,0 +1,17 @@
+{
+  "name": "leumas-test-suite",
+  "version": "1.1.0",
+  "description": "A lightweight, SDK-friendly, dynamic JavaScript testing suite.",
+  "main": "index.js",
+  "bin": {
+    "leumas-test-suite": "./run.js"
+  },
+  "scripts": {
+    "test": "node ./run.js"
+  },
+  "author": "Leumas",
+  "license": "MIT",
+  "dependencies": {
+    "glob": "^8.1.0"
+  }
+}
